@@ -1,6 +1,6 @@
 # Le Transalpiste
 
-Site de la chaîne YouTube Le Transalpiste : carte des roulages, récits de voyage, traces GPX, la moto et l'équipement.
+Site de la chaîne YouTube Le Transalpiste : carte des voyages, récits, traces GPX, la moto et l'équipement.
 
 En ligne sur https://letransalpiste.fr
 
